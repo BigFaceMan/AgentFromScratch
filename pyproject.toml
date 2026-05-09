@@ -1,0 +1,19 @@
+[project]
+name = "agentfromscratch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=2.36.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["model_ai/test", "agent_core/test", "agent_coding/test"]
+python_files = ["test_*.py"]
+pythonpath = ["."]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
